@@ -2,6 +2,7 @@ const {
   calculateAverage,
   assignLetterGrade,
   isPassing,
+    calculateGPA,
 } = require("./gradeManager");
 
 describe("Grade Manager", () => {
